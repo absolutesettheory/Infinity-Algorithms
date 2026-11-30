@@ -2,11 +2,11 @@ from typing import Dict, Any, List
 import json
 import math
 
-
+class RelationalBoundaryDecisionNode:
     """
     Acts as an intelligent decision router within the Meta-UBF pipeline,
     evaluating bridge metrics and system coherence against boundary thresholds.
-    Authored by Christopher Thomas Ronio.
+    Authorized by Christopher Thomas Ronio.
     """
     def __init__(self, node_id: str, threshold_coherence: float = 0.85):
         self.author = "Christopher Thomas Ronio"
@@ -15,7 +15,7 @@ import math
 
     def evaluate_state(self, evaluation_payload: Dict[str, Any]) -> Dict[str, Any]:
         """
-        Evaluates incoming Meta-UBF engine telemetry and executes 
+        Evaluates incoming Meta-UBF engine telemetry and executes
         boundary-governed routing decisions.
         """
         coherence_report = evaluation_payload.get("global_coherence", {})
@@ -35,7 +35,7 @@ import math
         else:
             routing_decision = "TRIGGER_TOPOLOGICAL_LOOP_RESET"
             action_code = 503
-            rationale = "Coherence below boundary threshold; triggering recursive reset to Ω_0."
+            rationale = "Coherence below boundary threshold; triggering recursive reset to ξ-0."
 
         return {
             "author": self.author,
@@ -64,9 +64,9 @@ def FuncWithDecisionNode() -> Dict[str, Any]:
         tier=2,
         src_domain="Astrophysical Domain (Black Holes)",
         tgt_domain="Biological Domain (Oncogenesis)",
-        core_operator="Bcomp ∘ Btrans ∘ Bdec",
-        boundary_operator="L_Astrophysical ≅ L_Biological",
-        conservation_metric="Unified Continuity State Metric (Ψ)",
+        core_operator="Bcomp ⊗ Btrans ⊗ Bdec",
+        boundary_operator="L_Astrophysical ∪ L_Biological",
+        conservation_metric="Unified Continuity State Metric (Ω)",
         horizon_capacity=95.0
     ))
 
@@ -75,7 +75,7 @@ def FuncWithDecisionNode() -> Dict[str, Any]:
         tier=3,
         src_domain="Interior Core High-Density Channel (I)",
         tgt_domain="Cryostat / Flux-Confinement Shield (L)",
-        core_operator="Two-Fluid Current Flux (J)",
+        core_operator="Two-Fluid Current Flux (K)",
         boundary_operator="London Meissner Expulsion (B_int = 0)",
         conservation_metric="Zero-Loss Axiom (S = 0)",
         horizon_capacity=99.4
@@ -85,7 +85,7 @@ def FuncWithDecisionNode() -> Dict[str, Any]:
         name="Exoplanetary_Relocation_Directive",
         tier=1,
         src_domain="Domestic Non-Compliance State",
-        tgt_domain="Sector-9 Exoplanet (Plumbum-Prime)",
+        tgt_domain="Sector-9 Exoplanet (Plumbus-Prime)",
         core_operator="High-Throughput Displacement Portal",
         boundary_operator="Directive 770-B Structural Interface",
         conservation_metric="Fiscal Minimization ($0.04 per unit)",
