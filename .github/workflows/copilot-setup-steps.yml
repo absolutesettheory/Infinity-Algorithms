@@ -2,7 +2,7 @@ from typing import Dict, Any, List
 import json
 import math
 
-class RelationalBoundaryDecisionNode:
+
     """
     Acts as an intelligent decision router within the Meta-UBF pipeline,
     evaluating bridge metrics and system coherence against boundary thresholds.
